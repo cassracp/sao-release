@@ -21,6 +21,19 @@
 #    - **[FB-XXXX] Título Curto do Ajuste:** Descrição objetiva do benefício ou da correção.
 -->
 
+## [0.11.4] - 02 de Dezembro de 2026
+
+"Build de Melhoria e Correção"
+
+### O que há de novo
+
+- **Iniciar como "Aparecer Offline" com o Windows:** Em **Configurações → Geral**, você agora pode escolher que o SAO inicie como **Aparecer Offline** sempre que abrir junto com o Windows. Seu status permanece invisível até você trocá-lo manualmente no menu do perfil, sem afetar o status normal quando você abre o aplicativo por conta própria.
+
+### Melhorias e Correções
+
+- **Abertura Mais Rápida e Estável da Agenda:** Corrigido um problema que podia deixar a Agenda travada na tela "Carregando agendas..." quando várias pessoas abriam ou atualizavam o módulo ao mesmo tempo. Agora o carregamento das suas agendas acontece de forma imediata e sem filas de espera.
+- **[FB-0128] Gravação de Vídeo Mais Nítida:** Os vídeos gravados no módulo de Captura de Tela agora saem com mais nitidez, e textos pequenos, como menus e legendas, ficam bem mais fáceis de ler. Ao enviar a gravação pelo ComuChat!, o vídeo também mantém a resolução original (até Full HD) em vez de ser reduzido, e o arquivo continua leve.
+
 ## [0.11.3] - 25 de Novembro de 2026
 
 "Build de Melhoria e Correção"
