@@ -21,6 +21,20 @@
 #    - **[FB-XXXX] Título Curto do Ajuste:** Descrição objetiva do benefício ou da correção.
 -->
 
+## [0.11.5] - 15 de Dezembro de 2026
+
+"Build de Melhoria e Correção"
+
+### O que há de novo
+
+- **Aviso de Reportes Parecidos:** Ao descrever um erro ou uma ideia em **Reportar erro ou solicitar melhoria**, o SAO agora avisa se alguém já relatou algo parecido, mostrando o andamento e, quando já foi resolvido, a versão em que isso aconteceu. Assim você evita abrir um relato repetido e já sabe o que esperar.
+
+### Melhorias e Correções
+
+- **[FB-0062] Aviso de Mensagem Encaminhada no ComuChat!:** Mensagens encaminhadas agora exibem o aviso "Encaminhada" para quem as recebe, e o aviso permanece ao reabrir a conversa. Mensagens encaminhadas antes desta versão não têm o aviso.
+- **[FB-0130] Resposta a Imagens no ComuChat!:** Ao responder uma mensagem que só tem imagem, a citação agora mostra "Imagem" (ou "Arquivo", para outros anexos) em vez de ficar vazia.
+- **[FB-0129] Acompanhamento com Anexo na Intranet DeMaria:** Ao enviar um acompanhamento com anexo e confirmar o aviso do SAC, a Intranet não volta mais para a tela de login: o envio é feito uma única vez, com o anexo. O botão **Cancelar** desses avisos agora também cancela de verdade a ação.
+
 ## [0.11.4] - 02 de Dezembro de 2026
 
 "Build de Melhoria e Correção"
