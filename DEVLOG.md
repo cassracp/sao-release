@@ -21,6 +21,16 @@
 #    - **[FB-XXXX] Título Curto do Ajuste:** Descrição objetiva do benefício ou da correção.
 -->
 
+## [0.11.6] - 18 de Dezembro de 2026
+
+"Build de Melhoria e Correção"
+
+### Melhorias e Correções
+
+- **Agendamento em Bloco Livre na Agenda:** A busca de horários livres agora considera apenas vagas realmente disponíveis, evitando que agendamentos já ocupados ou cancelados apareçam por engano e causem erro de permissão ao salvar. Ao criar um agendamento avulso, você também pode marcar a opção para já criá-lo como bloco de Agenda Livre.
+- **Imagens Coladas na Intranet DeMaria:** Ao clicar numa imagem que veio do Editor de Textos, ela agora abre no visualizador de imagens do próprio SAO, com zoom e a opção de copiar. Antes o clique não fazia nada dentro do SAO.
+- **Mini Editor de Textos:** O campo de texto agora tem fundo e borda com contraste mais confortável, e o negrito e o código inline se destacam melhor do texto comum, nos temas claro e escuro. Também passou a mostrar o texto de ajuda quando está vazio.
+
 ## [0.11.5] - 15 de Dezembro de 2026
 
 "Build de Melhoria e Correção"
